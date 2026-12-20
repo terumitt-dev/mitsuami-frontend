@@ -20,7 +20,7 @@ steps:
   # 本番用のイメージはまだないので、lint とビルドが通ることだけを確認する。
   # シークレットは参照しない。
   - name: build
-    image: node:26-bookworm-slim
+    image: node:26.15.1-bookworm-slim
     commands:
       - npm ci
       - npm run lint
