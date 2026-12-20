@@ -11,7 +11,7 @@ Vite と React の雛形だけがあります。表示されるのは Vite の�
 
 ## 技術
 
-- Node.js 26
+- Node.js 26（26.15.1 に固定）
 - React 19 / TypeScript / Vite
 
 ## 起動
